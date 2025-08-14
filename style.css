@@ -1,0 +1,27 @@
+body
+{
+    display: flex;
+    justify-content:center;
+    
+}
+.app
+{
+    width:300px;
+    border:1px solid gray;
+    background-color: skyblue;
+    border-radius:10px;
+    padding:10px;
+    text-align: center;
+    line-height:1.2;
+    text-transform: capitalize;
+    line-height:2;
+}
+.app .btn button
+{
+    text-transform: capitalize;
+    width:80px;
+    padding:10px;
+    border-radius:10px;
+    outline: none;
+    border:1px solid gray;
+}
